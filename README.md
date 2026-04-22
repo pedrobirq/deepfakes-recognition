@@ -7,6 +7,8 @@
 
 Для оценки качества модели использовалась метрика *f1-score*. Её значение итоговой модели составило *0.61444*
 
+[Ссылка на веса моделей](https://drive.google.com/drive/folders/1y6XtfBrmnbzwNXzizyRwm7BSJ7JtvSJO?usp=sharing)
+
 ## Архитектура модели
 
 ### Источники
