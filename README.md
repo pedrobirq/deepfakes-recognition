@@ -10,6 +10,7 @@
 [Ссылка на веса моделей](https://drive.google.com/drive/folders/1y6XtfBrmnbzwNXzizyRwm7BSJ7JtvSJO?usp=sharing)
 
 [Сслыка на блокнот с первыми экспериментами без модуля preprocessing](https://drive.google.com/file/d/1fd3_di9vD30T1JbLAYdqgozh2HcdcNY4/view?usp=sharing)
+
 [Ссылка на блокнот с моделями, обученных через модуль preprocessing](https://drive.google.com/file/d/1QN5TKl1O-NByvvl4Cpp_A9TXTYbqJwJG/view?usp=sharing)
 
 ## Архитектура модели
